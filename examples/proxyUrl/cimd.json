@@ -1,0 +1,15 @@
+{
+  "client_id": "https://swicg.github.io/activitypub-api/examples/proxyUrl/cimd.json",
+  "client_name": "Example OAuth Client for ActivityPub API",
+  "redirect_uris": [
+    "https://swicg.github.io/activitypub-api/examples/proxyUrl/index.html"
+  ],
+  "scope": "read write",
+  "token_endpoint_auth_method": "none",
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "client_uri": "https://swicg.github.io/activitypub-api/examples/proxyUrl/index.html",
+  "logo_uri": "https://swicg.github.io/activitypub-api/examples/proxyUrl/activitypub.png",
+  "software_id": "1027348F-E698-45C4-8900-F1144E57807C",
+  "software_version": "0.1.1"
+}
