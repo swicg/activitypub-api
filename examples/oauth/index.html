@@ -22,7 +22,7 @@
     <script type="module">
       import * as oauth from 'https://cdn.jsdelivr.net/npm/oauth4webapi@3/+esm';
 
-      const redirectUri = window.location.origin + window.location.pathname;
+      const redirectUri = (new URL('index.html', window.location.href)).toString();
       const cimd_id = (new URL('cimd.json', window.location.href)).toString();
       const d8c2_id = (new URL('d8c2.jsonld', window.location.href)).toString();
       const version = "0.1.1";
