@@ -267,151 +267,151 @@
           <th>Title</th>
           <th>Meaning</th>
         </tr>
-        <tr>
-          <td>https://swicg.github.io/activitypub-api/scopes#identity</td>
+        <tr id="scope-identity">
+          <td>https://w3id.org/ap/identity</td>
           <td>See your identity</td>
           <td>
             Read your ActivityPub actor id and object. This is required
             unless the server supports anonymous OAuth authentication.
           </td>
         </tr>
-        <tr>
-          <td>https://swicg.github.io/activitypub-api/scopes#readall</td>
+        <tr id="readall">
+          <td>https://w3id.org/ap/readall</td>
           <td>Read all your data</td>
           <td>Read any data for the user, including their profile, standard collections, content.</td>
         </tr>
-        <tr>
-          <td>https://swicg.github.io/activitypub-api/scopes#readany</td>
+        <tr id="readany">
+          <td>https://w3id.org/ap/readany</td>
           <td>Read data on any server</td>
           <td>Read data on the user's home server, however that is defined, and use <code>proxyUrl</code> to access data on other servers with the user's authorization.</td>
         </tr>
-        <tr>
-          <td>https://swicg.github.io/activitypub-api/scopes#readown</td>
+        <tr id="readown">
+          <td>https://w3id.org/ap/readown</td>
           <td>Read data on its own server</td>
           <td>Read data on the client's own server, with the same domain as the the client's CIMD identity.</td>
         </tr>
-        <tr>
-          <td>https://swicg.github.io/activitypub-api/scopes#readlocal</td>
+        <tr id="readlocal">
+          <td>https://w3id.org/ap/readlocal</td>
           <td>Read data on your server</td>
           <td>Read data on the user's home server, however that is defined.</td>
         </tr>
-        <tr>
-          <td>https://swicg.github.io/activitypub-api/scopes#readinbox</td>
+        <tr id="readinbox">
+          <td>https://w3id.org/ap/readinbox</td>
           <td>Read your inbox feed</td>
           <td>Read the actor's <code>inbox</code> collection and collection pages, and any activities in that collection, including activities from remote servers, and their properties, like <code>actor</code> and <code>object</code>.</td>
         </tr>
-        <tr>
-          <td>https://swicg.github.io/activitypub-api/scopes#readoutbox</td>
+        <tr id="readoutbox">
+          <td>https://w3id.org/ap/readoutbox</td>
           <td>Read your outbox feed</td>
           <td>Read the actor's <code>outbox</code> collection and collection pages, and any activities in that collection, and their properties, like <code>actor</code> and <code>object</code>.</td>
         </tr>
-        <tr>
-          <td>https://swicg.github.io/activitypub-api/scopes#readfollowers</td>
+        <tr id="readfollowers">
+          <td>https://w3id.org/ap/readfollowers</td>
           <td>See who follows you</td>
           <td>Read the actor's <code>followers</code> collection and collection pages, and any actors in that collection.</td>
         </tr>
-        <tr>
-          <td>https://swicg.github.io/activitypub-api/scopes#readfollowing</td>
+        <tr id="readfollowing">
+          <td>https://w3id.org/ap/readfollowing</td>
           <td>See who you follow</td>
           <td>Read the actor's <code>following</code> collection and collection pages, and any actors in that collection.</td>
         </tr>
-        <tr>
-          <td>https://swicg.github.io/activitypub-api/scopes#readliked</td>
+        <tr id="readliked">
+          <td>https://w3id.org/ap/readliked</td>
           <td>See what you've liked</td>
           <td>Read the actor's <code>liked</code> collection and collection pages, and any objects in that collection.</td>
         </tr>
-        <tr>
-          <td>https://swicg.github.io/activitypub-api/scopes#createcontent</td>
+        <tr id="createcontent">
+          <td>https://w3id.org/ap/createcontent</td>
           <td>Create new content</td>
           <td>Make new notes, articles, images, videos, or audio.</td>
         </tr>
-        <tr>
-          <td>https://swicg.github.io/activitypub-api/scopes#updatecontent</td>
+        <tr id="updatecontent">
+          <td>https://w3id.org/ap/updatecontent</td>
           <td>Edit existing content</td>
           <td>Update existing notes, articles, images, videos, or audio, whether or not they were created with the same client.</td>
         </tr>
-        <tr>
-          <td>https://swicg.github.io/activitypub-api/scopes#deletecontent</td>
+        <tr id="deletecontent">
+          <td>https://w3id.org/ap/deletecontent</td>
           <td>Delete content</td>
           <td>Delete existing notes, articles, images, videos, or audio, whether or not they were created with the same client.</td>
         </tr>
-        <tr>
-          <td>https://swicg.github.io/activitypub-api/scopes#follow</td>
+        <tr id="follow">
+          <td>https://w3id.org/ap/follow</td>
           <td>Follow and unfollow accounts</td>
           <td>Follow local and remote accounts. Unfollow local and remote accounts.</td>
         </tr>
-        <tr>
-          <td>https://swicg.github.io/activitypub-api/scopes#managefollowers</td>
+        <tr id="managefollowers">
+          <td>https://w3id.org/ap/managefollowers</td>
           <td>Accept, reject, and remove followers</td>
           <td>Accept and reject local and remote follow requests. Remove local and remote followers.</td>
         </tr>
-        <tr>
-          <td>https://swicg.github.io/activitypub-api/scopes#managecollections</td>
+        <tr id="managecollections">
+          <td>https://w3id.org/ap/managecollections</td>
           <td>Add items to and remove items from collections</td>
           <td>For user-managed collections, add and remove items.</td>
         </tr>
-        <tr>
-          <td>https://swicg.github.io/activitypub-api/scopes#like</td>
+        <tr id="like">
+          <td>https://w3id.org/ap/like</td>
           <td>Like and unlike content</td>
           <td>Like notes, articles, video, audio, images, and other content. Undo those likes.</td>
         </tr>
-        <tr>
-          <td>https://swicg.github.io/activitypub-api/scopes#share</td>
+        <tr id="share">
+          <td>https://w3id.org/ap/share</td>
           <td>Share and unshare content</td>
           <td>Announce notes, articles, video, audio, images, and other content. Announce any activities. Undo those announcements.</td>
         </tr>
-        <tr>
-          <td>https://swicg.github.io/activitypub-api/scopes#block</td>
+        <tr id="block">
+          <td>https://w3id.org/ap/block</td>
           <td>Block and unblock accounts</td>
           <td>Block local and remote actors. Undo those blocks.</td>
         </tr>
-        <tr>
-          <td>https://swicg.github.io/activitypub-api/scopes#flag</td>
+        <tr id="flag">
+          <td>https://w3id.org/ap/flag</td>
           <td>Report accounts</td>
           <td>Flag local and remote accounts to the user's moderators and/or the accounts' moderators.</td>
         </tr>
-        <tr>
-          <td>https://swicg.github.io/activitypub-api/scopes#reactlocal</td>
+        <tr id="reactlocal">
+          <td>https://w3id.org/ap/reactlocal</td>
           <td>Interact with content on your server</td>
           <td>Like, announce, and reply to notes, articles, video, audio and images and other content on the actor's own server.</td>
         </tr>
-        <tr>
-          <td>https://swicg.github.io/activitypub-api/scopes#reactany</td>
+        <tr id="reactany">
+          <td>https://w3id.org/ap/reactany</td>
           <td>Interact with content on any server</td>
           <td>Like, announce, and reply to notes, articles, video, audio and images and other content on the actor's own server or remote servers.</td>
         </tr>
-        <tr>
-          <td>https://swicg.github.io/activitypub-api/scopes#reactown</td>
+        <tr id="reactown">
+          <td>https://w3id.org/ap/reactown</td>
           <td>Interact with content on its own server</td>
           <td>Like, announce, and reply to notes, articles, video, audio and images and other content on the same server as the CIMD identity of the client.</td>
         </tr>
-        <tr>
-          <td>https://swicg.github.io/activitypub-api/scopes#addressall</td>
+        <tr id="addressall">
+          <td>https://w3id.org/ap/addressall</td>
           <td>Post to anyone</td>
           <td>The client can include any addressee in the <code>to</code>, <code>cc</code>, <code>bcc</code>, <code>bto</code> or <code>audience</code> properties of a new activity.</td>
         </tr>
-        <tr>
-          <td>https://swicg.github.io/activitypub-api/scopes#addresspublic</td>
+        <tr id="addresspublic">
+          <td>https://w3id.org/ap/addresspublic</td>
           <td>Post publicly</td>
           <td>The client can include <code>as:Public</code> in the <code>to</code>, <code>cc</code>, <code>bcc</code>, <code>bto</code> or <code>audience</code> properties of a new activity.</td>
         </tr>
-        <tr>
-          <td>https://swicg.github.io/activitypub-api/scopes#addressactor</td>
+        <tr id="addressactor">
+          <td>https://w3id.org/ap/addressactor</td>
           <td>Post privately</td>
           <td>The client can include other actor's ids in the <code>to</code>, <code>cc</code>, <code>bcc</code>, <code>bto</code> or <code>audience</code> properties of a new activity.</td>
         </tr>
-        <tr>
-          <td>https://swicg.github.io/activitypub-api/scopes#addressfollowers</td>
+        <tr id="addressfollowers">
+          <td>https://w3id.org/ap/addressfollowers</td>
           <td>Post to your followers</td>
           <td>The client can include the actor's <code>followers</code> collection in the <code>to</code>, <code>cc</code>, <code>bcc</code>, <code>bto</code> or <code>audience</code> properties of a new activity.</td>
         </tr>
-        <tr>
-          <td>https://swicg.github.io/activitypub-api/scopes#uploadfiles</td>
+        <tr id="uploadfiles">
+          <td>https://w3id.org/ap/uploadfiles</td>
           <td>Upload files</td>
           <td>The client can use the MediaUpload endpoint.</td>
         </tr>
-        <tr>
-          <td>https://swicg.github.io/activitypub-api/scopes#updateprofile</td>
+        <tr id="updateprofile">
+          <td>https://w3id.org/ap/updateprofile</td>
           <td>Change your profile, including your avatar</td>
           <td>The client can update the actor's profile, adding or removing any properties in the profile, including the <code>icon</code> property.</td>
         </tr>
